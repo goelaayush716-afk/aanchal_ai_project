@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Luvia — Timeless luxury crafted for modern elegance. Premium designer handbags, evening clutches, luxury totes, and limited edition collections. Carry Confidence.">
+  <title>Luvia — Luxury Designer Bags</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-logo">LU<span>VIA</span></div>
+      <div class="loader-bar">
+        <div class="loader-progress" id="loaderProgress"></div>
+      </div>
+      <p class="loader-tagline">Luxury Redefined.</p>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">LU<span>VIA</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="product.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#vip-club">VIP Club</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero-bag.png" alt="Premium designer leather handbag" id="heroBg">
+    </div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-spotlight"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-label">✦ Signature Collection 2026</p>
+      <h1 class="text-reveal">The Art of<br>Luxury.</h1>
+      <p class="hero-subtitle">Discover the Signature Collection 2026</p>
+      <a href="#collection" class="btn btn-primary magnetic">🛍 Shop Now</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== SIGNATURE COLLECTION ===== -->
+  <section class="collection section-pad" id="collection">
+    <div class="container" style="text-align:center;">
+      <p class="section-label reveal">The Collection</p>
+      <h2 class="section-title reveal">Signature Collection</h2>
+      <div class="gold-divider reveal"></div>
+      <p class="section-subtitle reveal">Each piece tells a story of meticulous craftsmanship, premium materials, and
+        timeless design.</p>
+
+      <div class="collection-grid">
+        <!-- Card 1 -->
+        <div class="product-card reveal tilt-card" data-product="handbag">
+          <div class="product-card-img">
+            <img src="images/designer-handbag.png" alt="Designer Handbag">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('handbag')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Designer Handbags</h3>
+            <p class="product-desc">Premium Italian leather with gold-finished hardware</p>
+            <p class="product-price">₹18,999</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card reveal tilt-card" data-product="clutch">
+          <div class="product-card-img">
+            <img src="images/evening-clutch.png" alt="Evening Clutch">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('clutch')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Evening Clutches</h3>
+            <p class="product-desc">Crystal-embellished elegance for your finest evenings</p>
+            <p class="product-price">₹8,999</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card reveal tilt-card" data-product="tote">
+          <div class="product-card-img">
+            <img src="images/luxury-tote.png" alt="Luxury Tote Bag">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('tote')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Luxury Tote Bags</h3>
+            <p class="product-desc">Spacious sophistication for the modern woman</p>
+            <p class="product-price">₹14,999</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card reveal tilt-card" data-product="limited">
+          <div class="product-card-img">
+            <img src="images/limited-edition-bag.png" alt="Limited Edition Collection">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('limited')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Limited Edition</h3>
+            <p class="product-desc">Exclusive hand-numbered collector's masterpiece</p>
+            <p class="product-price">₹45,000</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CRAFTSMANSHIP ===== -->
+  <section class="craftsmanship section-pad" id="craftsmanship">
+    <div class="container">
+      <div class="craft-grid">
+        <div class="craft-image reveal-left">
+          <img src="images/craftsmanship-bag.png" alt="Artisan hand-stitching luxury leather bag">
+        </div>
+        <div class="craft-text reveal-right">
+          <p class="section-label">The Art of</p>
+          <h3>Exceptional Craftsmanship</h3>
+          <div class="gold-divider" style="margin-left:0;"></div>
+          <p>Each piece is meticulously handcrafted to reflect elegance and durability. Our master artisans dedicate
+            decades to perfecting their craft, selecting only the finest Italian leather to create bags that embody
+            sophistication.</p>
+          <div class="craft-features">
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>100% Genuine Leather</span>
+            </div>
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Handcrafted Detailing</span>
+            </div>
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Gold-Plated Hardware</span>
+            </div>
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Premium Inner Lining</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container" style="text-align:center;">
+      <p class="section-label reveal">Voices of Elegance</p>
+      <h2 class="section-title reveal">What Our Clients Say</h2>
+      <div class="gold-divider reveal"></div>
+
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+                class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-quote">"The finishing and elegance are beyond expectations. Every detail speaks of
+              luxury and sophistication."</p>
+            <p class="testimonial-author">Priya Sharma</p>
+            <p class="testimonial-title">Fashion Influencer, Mumbai</p>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+                class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-quote">"I've carried Gucci and Louis Vuitton, but Luvia offers the same premium
+              feel at a fraction of the price. Absolutely stunning craftsmanship."</p>
+            <p class="testimonial-author">Ananya Reddy</p>
+            <p class="testimonial-title">Creative Director, Vogue India</p>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span
+                class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-quote">"From the packaging to the last stitch — every detail speaks volumes. My bridal
+              clutch was the highlight of my trousseau."</p>
+            <p class="testimonial-author">Meera Kapoor</p>
+            <p class="testimonial-title">Bride & Lifestyle Blogger</p>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIMITED EDITION ===== -->
+  <section class="limited-edition section-pad" id="limited-section">
+    <div class="container">
+      <div class="limited-grid">
+        <div class="limited-image reveal-left">
+          <img src="images/limited-edition-bag.png" alt="Limited Edition Royal Bag">
+          <div class="limited-badge">Limited Edition</div>
+        </div>
+        <div class="limited-text reveal-right">
+          <p class="section-label">Exclusive Release</p>
+          <h3 class="shimmer">The Royal Collection</h3>
+          <p>Exclusive Royal Collection — Limited Production. Only 100 pieces will ever exist. Hand-numbered with gold
+            accents, rose gold hardware, and premium calfskin leather. A collector's masterpiece crafted for those who
+            demand the extraordinary.</p>
+          <div class="countdown" id="countdown">
+            <div class="countdown-block"><span class="number" id="cdDays">00</span><span class="label">Days</span></div>
+            <div class="countdown-block"><span class="number" id="cdHours">00</span><span class="label">Hours</span>
+            </div>
+            <div class="countdown-block"><span class="number" id="cdMins">00</span><span class="label">Minutes</span>
+            </div>
+            <div class="countdown-block"><span class="number" id="cdSecs">00</span><span class="label">Seconds</span>
+            </div>
+          </div>
+          <a href="product.html" class="btn btn-primary magnetic">Reserve Yours</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PACKAGING ===== -->
+  <section class="packaging section-pad" id="packaging">
+    <div class="container">
+      <div class="packaging-grid">
+        <div class="packaging-text reveal-left">
+          <p class="section-label">The Experience</p>
+          <h3>Unboxing Perfection</h3>
+          <div class="gold-divider" style="margin-left:0;"></div>
+          <p>Delivered in our signature luxury packaging for an unforgettable unboxing experience. From the moment you
+            touch the box, you know you're holding something extraordinary.</p>
+          <div class="packaging-features">
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Magnetic Closure Rigid Box</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Gold Embossed Logo</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Satin Dust Bag</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Personalized Thank You Card</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Certificate of Authenticity</span>
+            </div>
+          </div>
+        </div>
+        <div class="packaging-image reveal-right">
+          <img src="images/craftsmanship-bag.png" alt="Luxury bag packaging experience">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIP CLUB ===== -->
+  <section class="vip-club section-pad" id="vip-club">
+    <div class="container">
+      <div class="vip-content reveal">
+        <p class="section-label">Exclusive Access</p>
+        <h2 class="shimmer">Join the Inner Circle</h2>
+        <div class="gold-divider"></div>
+        <p>Be the first to access limited drops, exclusive collections, and VIP-only events. Early access to limited
+          collections, festive special edition launches, and member-only pricing.</p>
+        <form class="vip-form"
+          onsubmit="event.preventDefault(); alert('Welcome to the Inner Circle. Carry Confidence.');">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Join Now</button>
+        </form>
+        <div class="vip-perks">
+          <div class="vip-perk"><span>✦</span> Early Access</div>
+          <div class="vip-perk"><span>✦</span> Exclusive Drops</div>
+          <div class="vip-perk"><span>✦</span> VIP Events</div>
+          <div class="vip-perk"><span>✦</span> Member Pricing</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">YOUR <span>STYLE</span></a>
+          <p>Timeless luxury crafted for modern elegance. Every bag is a promise of excellence.</p>
+          <p class="footer-tagline">"Carry Confidence."</p>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <a href="product.html">Designer Handbags</a>
+          <a href="product.html">Evening Clutches</a>
+          <a href="product.html">Luxury Tote Bags</a>
+          <a href="product.html">Limited Edition</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="#">Craftsmanship</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Contact Us</a>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Care Guide</a>
+          <a href="#">EMI Options</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Luvia. All rights reserved. Luxury Redefined.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== QUICK VIEW MODAL ===== -->
+  <div class="modal-overlay" id="quickViewModal">
+    <div class="modal">
+      <div class="modal-image">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <img src="" alt="" id="modalImage">
+      </div>
+      <div class="modal-details">
+        <p class="modal-category" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-tagline" id="modalTagline"></p>
+        <p class="modal-description" id="modalDesc"></p>
+        <p class="modal-price" id="modalPrice"></p>
+        <ul class="modal-features" id="modalFeatures"></ul>
+        <a href="product.html" class="btn btn-primary" style="text-align:center;">View Full Details</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
